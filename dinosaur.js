@@ -119,6 +119,8 @@ function scrollGround() {
     if (gameOver) return;
 
     groundOffset -= runSpeed;
+    if(groundOffset==100)
+      runSpeed++;
     game.style.backgroundPosition = groundOffset + "px bottom";
   }, 20);
 }
